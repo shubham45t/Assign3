@@ -1,0 +1,4 @@
+Linux kali 6.18.12+kali-amd64 #1 SMP PREEMPT_DYNAMIC Kali 6.18.12-1kali1 (2026-02-25) x86_64 GNU/Linux
+               total        used        free      shared  buff/cache   available
+Mem:            7909        1175        4931          16        2056        6734
+Swap:            953           0         953
